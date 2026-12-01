@@ -1,0 +1,16 @@
+name: musique_ia
+description: Générateur de musique IA avec crédits
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.5.0
+  just_audio: ^0.9.38
+
+flutter:
+  uses-material-design: true
